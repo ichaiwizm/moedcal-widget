@@ -14,7 +14,7 @@ Paste this into a page. The first part of the path is the language (`en`, `fr` o
         style="border:0;max-width:100%" loading="lazy"></iframe>
 ```
 
-It shows the next Friday, the Torah portion, candle lighting and Havdalah, follows the visitor's light or dark setting, and is right to left in Hebrew. A working page is in [`examples/embed.html`](examples/embed.html). City addresses are the ones used on the site: `paris`, `marseille`, `london`, `new-york`, `jerusalem`.
+It shows the next Friday, the Torah portion, candle lighting and Havdalah, follows the visitor's light or dark setting, and is right to left in Hebrew. A working page is in [`examples/embed.html`](examples/embed.html). City addresses are the ones used on the site (18 cities): `paris`, `marseille`, `lyon`, `nice`, `strasbourg`, `toulouse`, `london`, `antwerp`, `brussels`, `geneva`, `jerusalem`, `tel-aviv`, `haifa`, `new-york`, `los-angeles`, `miami`, `montreal`, `toronto`.
 
 You can pick a city and copy the code on the [widget page](https://moedcal.com/en/widget/).
 
