@@ -12,7 +12,10 @@ Paste this into a page. The first part of the path is the language (`en`, `fr` o
 <iframe src="https://moedcal.com/widget-frame/en/new-york/"
         title="Shabbat times" width="360" height="190"
         style="border:0;max-width:100%" loading="lazy"></iframe>
+<p style="margin:4px 0 0;font:12px/1.4 system-ui,sans-serif">Times: <a href="https://moedcal.com/en/shabbat-times/new-york/">Moed</a></p>
 ```
+
+The last line is the attribution required by the data licence (see below): keep it under the widget. In French it reads `Horaires : Moed`, in Hebrew `זמנים: מועד`; the widget page gives the exact code for each city and language.
 
 It shows the next Friday, the Torah portion, candle lighting and Havdalah, follows the visitor's light or dark setting, and is right to left in Hebrew. A working page is in [`examples/embed.html`](examples/embed.html). City addresses are the ones used on the site (18 cities): `paris`, `marseille`, `lyon`, `nice`, `strasbourg`, `toulouse`, `london`, `antwerp`, `brussels`, `geneva`, `jerusalem`, `tel-aviv`, `haifa`, `new-york`, `los-angeles`, `miami`, `montreal`, `toronto`.
 
@@ -38,6 +41,6 @@ The calculation method is described on [moedcal.com](https://moedcal.com/en/widg
 
 The code in this repository (the embed snippet and example) is under the [MIT licence](LICENSE).
 
-The data returned by the API is under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): credit "Times: Moed" with a link to moedcal.com. The widget carries that link, and it must stay in place.
+The data returned by the API is under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): credit "Times: Moed" with a link to moedcal.com. The embed code ends with that link, and it must stay in place. API responses carry it ready to paste in `attribution.html`.
 
 Times are calculated. For a halakhic decision, follow your rabbi and your community's custom.
