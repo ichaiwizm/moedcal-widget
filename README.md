@@ -21,6 +21,16 @@ It shows the next Friday, the Torah portion, candle lighting and Havdalah, follo
 
 You can pick a city and copy the code on the [widget page](https://moedcal.com/en/widget/).
 
+Each city keeps its own custom for candle lighting: 18 minutes before sunset in the diaspora (15 in London); in Israel 20 by default, 40 in Jerusalem, 30 in Haifa, Petah Tikva and Beer Sheva, 22 in Tel Aviv. The [method page](https://moedcal.com/en/method/) lists them.
+
+### Hanukkah
+
+From the first to the eighth night of Hanukkah (December 4 to 12, 2026), the widget replaces the Torah portion with the night's line: how many candles tonight and the time in the city. On the two Fridays of Hanukkah (December 4 and 11, 2026) it adds a third box, "Hanukkah until", the time the menorah must burn until (half an hour after nightfall), since it is lit before the Shabbat candles. Nothing to change in the code you pasted.
+
+## En français
+
+Un widget gratuit des horaires de Chabbat pour le site d'une synagogue, d'une école ou d'une communauté : allumage, sortie de Chabbat et paracha de la semaine pour votre ville (189 villes, dont Paris, Marseille, Lyon, Nice, Strasbourg, Toulouse, Bruxelles, Genève, Montréal, Jérusalem), sans compte, sans publicité, en clair ou en sombre. Pendant Hanoukka, il montre la bougie du soir et, les vendredis, jusqu'à quelle heure la hanoukkia doit brûler. Le code à copier : [moedcal.com/fr/widget/](https://moedcal.com/fr/widget/) (remplacez `en` par `fr` et la ville dans l'adresse du cadre, par exemple `https://moedcal.com/widget-frame/fr/paris/`).
+
 ## API
 
 Read only. Please stay under one request per second and cache responses for an hour.
