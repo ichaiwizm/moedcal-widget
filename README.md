@@ -17,7 +17,7 @@ Paste this into a page. The first part of the path is the language (`en`, `fr` o
 
 The last line is the attribution required by the data licence (see below): keep it under the widget. In French it reads `Horaires : Moed`, in Hebrew `זמנים: מועד`; the widget page gives the exact code for each city and language.
 
-It shows the next Friday, the Torah portion, candle lighting and Havdalah, follows the visitor's light or dark setting, and is right to left in Hebrew. A working page is in [`examples/embed.html`](examples/embed.html). City addresses are the ones used on the site (18 cities): `paris`, `marseille`, `lyon`, `nice`, `strasbourg`, `toulouse`, `london`, `antwerp`, `brussels`, `geneva`, `jerusalem`, `tel-aviv`, `haifa`, `new-york`, `los-angeles`, `miami`, `montreal`, `toronto`.
+It shows the next Friday, the Torah portion, candle lighting and Havdalah, follows the visitor's light or dark setting, and is right to left in Hebrew. A working page is in [`examples/embed.html`](examples/embed.html). City addresses are the ones used on the site. All 189 cities of the Moed app work, in 19 countries: the 18 major ones (`paris`, `marseille`, `lyon`, `nice`, `strasbourg`, `toulouse`, `london`, `antwerp`, `brussels`, `geneva`, `jerusalem`, `tel-aviv`, `haifa`, `new-york`, `los-angeles`, `miami`, `montreal`, `toronto`) and many more, such as `chicago`, `philadelphia`, `manchester`, `melbourne`, `johannesburg` or `buenos-aires`.
 
 You can pick a city and copy the code on the [widget page](https://moedcal.com/en/widget/).
 
